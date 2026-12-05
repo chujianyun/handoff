@@ -6,21 +6,32 @@
 
 ## 安装
 
-在项目目录里运行这条命令，可直接为 Codex 安装。
+在项目终端运行下面的命令，按提示选择要安装到的 Agent。
 
 ```sh
-npx skills add chujianyun/handoff --skill handoff --agent codex --yes
+npx skills add chujianyun/handoff --skill handoff
 ```
+
+也可以用 `--agent` 指定目标，直接完成安装。
+
+```sh
+# Codex
+npx skills add chujianyun/handoff --skill handoff --agent codex --yes
+
+# Claude Code
+npx skills add chujianyun/handoff --skill handoff --agent claude-code --yes
+```
+
+Cursor、Gemini CLI、OpenCode 等也可通过同一工具安装。各 Agent 对应的参数值见 [skills CLI 官方支持列表](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
 
 也可以把下面的提示词复制给 Agent，让它直接完成安装。
 
 ```text
 请从 https://github.com/chujianyun/handoff 安装 handoff 技能到当前项目，并直接执行安装。
-如果你运行在 Codex 中，请在项目目录执行：
-npx skills add chujianyun/handoff --skill handoff --agent codex --yes
-
-如果你运行在其他 Agent 中，请使用当前环境支持的技能安装方式。
-如果只能手动安装，请将仓库克隆到临时目录，把 SKILL.md 和 agents/ 放入当前 Agent 能识别的 handoff 技能目录。
+如果当前 Agent 受 skills CLI 支持，请在项目终端运行
+npx skills add chujianyun/handoff --skill handoff --agent AGENT_ID --yes
+把 AGENT_ID 换成当前 Agent 的标识，例如 Codex 用 codex，Claude Code 用 claude-code。
+如果当前环境无法使用这个工具，请将仓库克隆到临时目录，把 SKILL.md 和 agents/ 放入当前 Agent 能识别的 handoff 技能目录。
 安装后请核对 SKILL.md 已就位，并告诉我安装位置和调用方式。
 ```
 
