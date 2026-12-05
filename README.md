@@ -12,13 +12,17 @@
 npx skills add chujianyun/handoff --skill handoff --agent codex --yes
 ```
 
-手动安装也可以直接克隆仓库，无需登录 GitHub。
+也可以把下面的提示词复制给 Agent，让它直接完成安装。
 
-```sh
-git clone https://github.com/chujianyun/handoff.git
+```text
+请从 https://github.com/chujianyun/handoff 安装 handoff 技能到当前项目，并直接执行安装。
+如果你运行在 Codex 中，请在项目目录执行：
+npx skills add chujianyun/handoff --skill handoff --agent codex --yes
+
+如果你运行在其他 Agent 中，请使用当前环境支持的技能安装方式。
+如果只能手动安装，请将仓库克隆到临时目录，把 SKILL.md 和 agents/ 放入当前 Agent 能识别的 handoff 技能目录。
+安装后请核对 SKILL.md 已就位，并告诉我安装位置和调用方式。
 ```
-
-将 [SKILL.md](SKILL.md) 和 [agents](agents/) 放进 Agent 的技能目录下的 `handoff` 文件夹。Codex 可使用 `~/.agents/skills/handoff/`，Claude Code 可使用 `~/.claude/skills/handoff/`。已有旧版时，更新对应目录中的同名文件即可。
 
 ## 使用
 
