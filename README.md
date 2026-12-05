@@ -6,10 +6,16 @@
 
 ## 安装
 
-使用有仓库访问权限的 GitHub 账号克隆。
+在项目目录里运行这条命令，可直接为 Codex 安装。
 
 ```sh
-gh repo clone chujianyun/handoff
+npx skills add chujianyun/handoff --skill handoff --agent codex --yes
+```
+
+手动安装也可以直接克隆仓库，无需登录 GitHub。
+
+```sh
+git clone https://github.com/chujianyun/handoff.git
 ```
 
 将 [SKILL.md](SKILL.md) 和 [agents](agents/) 放进 Agent 的技能目录下的 `handoff` 文件夹。Codex 可使用 `~/.agents/skills/handoff/`，Claude Code 可使用 `~/.claude/skills/handoff/`。已有旧版时，更新对应目录中的同名文件即可。
